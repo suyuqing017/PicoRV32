@@ -1,0 +1,13 @@
+# Reproducible ORFS checkout and generated implementation data
+/flow/OpenROAD-flow-scripts/
+/rtl/picorv32/
+/logs/
+/objects/
+/reports/
+/results/sky130hd/
+/results/nangate45/
+/results/gf180/
+/results/asap7/
+/results/ihp-sg13g2/
+/results/summary.csv.tmp
+__pycache__/
